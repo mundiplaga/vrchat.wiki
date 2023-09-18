@@ -7,7 +7,7 @@ I use [Git for Unity](https://github.com/spoiledcat/git-for-unity#git-for-unity)
 - I use the [Imperium RoF2 client](https://imperium-eq.com/pages/install.html)
 
 ## World Creation
-- Setting up VRChat World Project
+- [Set up your VRChat World Project](https://creators.vrchat.com/worlds/creating-your-first-world/)
 - Extracting Zone assets from Everquest using LanternExtractor
 - Importing assets into Unity using LanternUnityTools
 - Exporting Zone into VRChat World
