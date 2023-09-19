@@ -12,7 +12,7 @@ I use [Git for Unity](https://github.com/spoiledcat/git-for-unity#git-for-unity)
 - [Importing/Exporting assets into Unity using LanternUnityTools](https://github.com/mundiplaga/vrchat/wiki/Importing-Exporting-assets-into-Unity-using-LanternUnityTools)
 - Open your VRChat World and import the package you made.
 - The mesh should auto import into Assets -> Content -> AssetBundleContent -> Zones -> `shortname`
-- Because you didn't export Shaders, it will appear pink. 
+- Because you didn't export Shaders and Scripts, you will have to fix those by Opening the Prefab and removing any scripts.
 
 ## Avatar Creation
 - Settings up VRChat Avatar Project
