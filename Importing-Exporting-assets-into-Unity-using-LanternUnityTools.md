@@ -4,6 +4,5 @@
 - Open the Unity Project and open up the `EQ Assets` folder and drag the zone directory you extracted into it to import.
 - Click on the EQ Menu Bar at the top of your Unity Project and select Import -> Zone
 - Type in your zone shortname and select any options desired and click Import.
-- In the Unity Project, navigate to Assets -> Content -> AssetBundleContent -> Zones and you should see a zone directory here.
-- The object you will export is in the root of the Zones directory.
-- Right click the object and select Export Package. For the purposes of VRChat, you can unselect the Shaders.
+- In the Unity Project, navigate to Assets -> Content -> AssetBundleContent -> Zones and you should see a prefab here named after your zone `shortname`
+- Right click the prefab and select Export Package. For the purposes of VRChat, you can unselect the Shaders.
