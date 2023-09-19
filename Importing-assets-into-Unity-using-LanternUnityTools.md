@@ -1,0 +1,4 @@
+- Download and install [Unity Hub](https://unity.com/download)
+- Clone the [LanternUnityTools Repo](https://github.com/LanternEQ/LanternUnityTools)
+- Open Unity Hub and add a Project and select the cloned LanternUnityTools directory. I am using `v0.1.6` which runs on Unity `2020.3.25f1`
+- Open the project...
