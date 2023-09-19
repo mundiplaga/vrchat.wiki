@@ -8,7 +8,7 @@ I use [Git for Unity](https://github.com/spoiledcat/git-for-unity#git-for-unity)
 
 ## World Creation
 - [Set up your VRChat World Project](https://creators.vrchat.com/worlds/creating-your-first-world/)
-- Extracting Zone assets from Everquest using LanternExtractor
+- [Extracting Zone assets from Everquest using LanternExtractor](https://github.com/mundiplaga/vrchat/wiki/Extracting-Zone-assets-from-Everquest-using-LanternExtractor)
 - Importing assets into Unity using LanternUnityTools
 - Exporting Zone into VRChat World
 - Shader Fixes...
