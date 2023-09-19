@@ -6,4 +6,4 @@
 - Type in your zone shortname and select any options desired and click Import.
 - In the Unity Project, navigate to Assets -> Content -> AssetBundleContent -> Zones and you should see a zone directory here.
 - The object you will export is in the root of the Zones directory.
-- Right click the object and select Export Package. For the purposes of VRChat, you can unselect the Shaders and Scripts.
+- Right click the object and select Export Package. For the purposes of VRChat, you can unselect the Shaders.
