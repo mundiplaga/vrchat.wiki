@@ -11,8 +11,8 @@ I use [Git for Unity](https://github.com/spoiledcat/git-for-unity#git-for-unity)
 - [Extracting Zone assets from Everquest using LanternExtractor](https://github.com/mundiplaga/vrchat/wiki/Extracting-Zone-assets-from-Everquest-using-LanternExtractor)
 - [Importing/Exporting assets into Unity using LanternUnityTools](https://github.com/mundiplaga/vrchat/wiki/Importing-Exporting-assets-into-Unity-using-LanternUnityTools)
 - Open your VRChat World and import the package you made.
-- The mesh should auto import into Assets -> Content -> AssetBundleContent -> Zones -> `shortname`
-- Because you didn't export Shaders and Scripts, you will have to fix those by Opening the Prefab and removing any scripts.
+- The objects should auto import into Assets -> Content -> AssetBundleContent -> Zones -> `shortname`
+- Grab the prefab named after your `shortname` and drag it into the scene. Make sure its position is 0,0,0
 
 ## Avatar Creation
 - Settings up VRChat Avatar Project
