@@ -10,7 +10,7 @@ I use [Git for Unity](https://github.com/spoiledcat/git-for-unity#git-for-unity)
 - [Set up your VRChat World Project](https://creators.vrchat.com/worlds/creating-your-first-world/)
 - [Extracting Zone assets from Everquest using LanternExtractor](https://github.com/mundiplaga/vrchat/wiki/Extracting-Zone-assets-from-Everquest-using-LanternExtractor)
 - [Importing/Exporting assets into Unity using LanternUnityTools](https://github.com/mundiplaga/vrchat/wiki/Importing-Exporting-assets-into-Unity-using-LanternUnityTools)
-- Importing into VRChat project and Script Compatibility Fixes
+- [Importing into VRChat project and Script Compatibility Fixes](https://github.com/mundiplaga/vrchat/wiki/Importing-into-VRChat-Project-and-Script-Compatibility-Fixes)
 
 ## Avatar Creation
 - Settings up VRChat Avatar Project
