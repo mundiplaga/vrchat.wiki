@@ -5,5 +5,5 @@
 - Click on the EQ Menu Bar at the top of your Unity Project and select Import -> Zone
 - Type in your zone shortname and select any options desired and click Import.
 - In the Unity Project, navigate to Assets -> Content -> AssetBundleContent -> Zones and you should see a zone directory here.
-- The mesh in the root of the directory is the main mesh. Inside the nested `Zone` directory is the mesh you will use as a collider.
-- Right click each mesh and select Export Package. For the purposes of VRChat, you can unselect the Shaders and Scripts.
+- The object you will export is in the root of the Zones directory.
+- Right click the object and select Export Package. For the purposes of VRChat, you can unselect the Shaders and Scripts.
