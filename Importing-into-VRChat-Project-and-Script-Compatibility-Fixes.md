@@ -1,0 +1,3 @@
+- Open your VRChat World and import the package you made.
+- The objects should auto import into Assets -> Content -> AssetBundleContent -> Zones -> `shortname`
+- Grab the prefab named after your `shortname` and drag it into the scene. Make sure its position is 0,0,0
