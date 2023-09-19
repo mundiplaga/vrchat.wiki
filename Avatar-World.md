@@ -2,9 +2,8 @@
 
 ## Patch Notes
 
-### July 11, 2023
+### July 2023
 Added Avatar Pedestals
-
 - Gnome Male/Female
 - Half Elf Male/Female
 - Barbarian Male/Female
@@ -13,5 +12,4 @@ Added Avatar Pedestals
 - High Elf Female
 
 Added a simple Mirror System
-
 Added a Portal to Kelethin world
