@@ -14,7 +14,7 @@ I use [Git for Unity](https://github.com/spoiledcat/git-for-unity#git-for-unity)
 - Add a mesh collider and set the mesh to the mesh named after your zone. Ex. `unrest_collision`
 - Now you can add a VRC Scene Descriptor and start working on publishing and testing your world.
 - Adding Doors
-- Adding mobs that move around
+- [Adding mobs that move around](https://github.com/mundiplaga/vrchat/wiki/Adding-mobs-that-move)
 
 ## Avatar Creation
 - Settings up VRChat Avatar Project
