@@ -19,3 +19,5 @@
 - Edit the Wolf Controller Animator, rename it to something that makes sense based on your mob, and edit it to look like this for the most basic config:
 <img src="https://github.com/mundiplaga/mundiplaga/blob/main/images/animator.PNG" width="800px">
 
+- Assign the extracted mob animations to the appropriate walk or idle states.
+- Note: you will have to edit those animations and remove any root transforms to ensure the animation doesn't override the model's transform. If you don't do this, the mob will walk sideways.
