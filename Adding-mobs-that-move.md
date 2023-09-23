@@ -4,3 +4,4 @@
   - Click the Object tab and select the base mesh for your world.
   - Select Navigation Static
   - Click the Bake tab and click Bake. This will generate a Navmesh.
+<img src="https://github.com/mundiplaga/mundiplaga/blob/main/images/navmesh.PNG" width="800px">
