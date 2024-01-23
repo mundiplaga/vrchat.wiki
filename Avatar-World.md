@@ -2,12 +2,12 @@
 
 Current Avatars Available:
 
-Dark Elf Male/Female
-Ogre Male/Female
-Wood Elf Male/Female
-Gnome Male/Female
-Iksar Male
-High Elf Male/Female
-Barbarian Male/Female
-Dwarf Male/Female
-Erudite Female
+Dark Elf Male/Female  
+Ogre Male/Female  
+Wood Elf Male/Female  
+Gnome Male/Female  
+Iksar Male  
+High Elf Male/Female  
+Barbarian Male/Female  
+Dwarf Male/Female  
+Erudite Female  
