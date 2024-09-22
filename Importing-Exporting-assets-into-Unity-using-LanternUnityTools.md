@@ -11,3 +11,4 @@
 
 - Click on the EQ menu Bar and select Import -> Characters
 - Type in "characters"
+- You will need to open animation files, copy all the frames, and create new animations in your VRChat project and paste the frames there. You will also need to delete any frames related to the ROOT of the model.
