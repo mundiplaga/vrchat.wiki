@@ -6,3 +6,8 @@
 - Type in your zone shortname and select any options desired and click Import.
 - In the Unity Project, navigate to Assets -> Content -> AssetBundleContent -> Zones and you should see a prefab here named after your zone `shortname`
 - Right click the prefab and select Export Package. For the purposes of VRChat, you can unselect the Shaders.
+
+## Character Animations
+
+- Click on the EQ menu Bar and select Import -> Characters
+- Type in "characters"
